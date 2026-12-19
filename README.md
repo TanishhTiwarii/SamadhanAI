@@ -1,75 +1,38 @@
-# React + TypeScript + Vite
+# SamadhanAI — AI-Powered Customer Complaint Management
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SamadhanAI is a customer complaint management platform that helps businesses receive, track, prioritise, and resolve customer complaints in one place — instead of losing them across calls, emails, and spreadsheets.
 
-Currently, two official plugins are available:
+## What it does
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**For customers**
+- Submit a complaint with category and retailer details
+- Track complaint status with a reference ID
+- See a timeline of updates as the complaint moves toward resolution
 
-## React Compiler
+**For support teams**
+- Admin inbox to view and manage incoming complaints
+- Complaint detail view with full history and notes
+- Resolution centre to work through open cases
+- Escalation flow for unresolved or high-priority complaints
+- Complaint clustering to spot repeated issues
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the ESLint configuration
+- React + TypeScript + Vite
+- React Router
+- Supabase
+- Recharts (analytics charts)
+- Lucide icons
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Run locally
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone https://github.com/TanishhTiwarii/SamadhanAI.git
+cd SamadhanAI
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## Author
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+Built by [Tanish Tiwari](https://github.com/TanishhTiwarii) — B.Sc. Data Science student at Symbiosis University of Applied Sciences, Indore, aspiring AI/ML engineer.
